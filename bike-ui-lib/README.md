@@ -33,7 +33,7 @@ To launch paintbooth, start a car emulator or connect a device, make sure the Pa
 
 ![Launching Paintbooth](documentation/images/launch_paintbooth.png)
 
-If it launches a LeakCanary activity instead of PaintBooth, either exit LeakCanary and launch PaintBooth as normal through the car's launcher, or click on the PaintBooth module > Edit configurations > Change "Launch: Default Activity" to "Specified Activity", and enter `com.android.car.ui.paintbooth.MainActivity`.
+If it launches a LeakCanary activity instead of PaintBooth, either exit LeakCanary and launch PaintBooth as normal through the car's launcher, or click on the PaintBooth module > Edit configurations > Change "Launch: Default Activity" to "Specified Activity", and enter `org.codelinaro.bike.ui.paintbooth.MainActivity`.
 
 ### Building and running the CarUi Plugin
 
@@ -43,7 +43,7 @@ Setting up the plugin is mostly the same as setting up paintbooth. However, when
 
 ### Running tests
 
-Once you've set up paintbooth as described above, just open one of the test classes in car-ui-lib > java > com.android.car.ui (androidTest) and click the green arrow next to one of the tests to run it:
+Once you've set up paintbooth as described above, just open one of the test classes in car-ui-lib > java > org.codelinaro.bike.ui (androidTest) and click the green arrow next to one of the tests to run it:
 
 ![Running tests](documentation/images/running_tests.png)
 

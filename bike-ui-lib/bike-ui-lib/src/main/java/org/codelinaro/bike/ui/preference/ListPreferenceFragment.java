@@ -13,11 +13,17 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.ui.preference;
+package org.codelinaro.bike.ui.preference;
 
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
-import static com.android.car.ui.preference.PreferenceDialogFragment.ARG_KEY;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.preference.PreferenceDialogFragment.ARG_KEY;
 
 import android.annotation.TargetApi;
 import android.os.Bundle;
@@ -34,17 +40,17 @@ import androidx.preference.Preference;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.android.car.ui.FocusArea;
-import com.android.car.ui.R;
-import com.android.car.ui.baselayout.Insets;
-import com.android.car.ui.baselayout.InsetsChangedListener;
-import com.android.car.ui.recyclerview.CarUiContentListItem;
-import com.android.car.ui.recyclerview.CarUiListItem;
-import com.android.car.ui.recyclerview.CarUiListItemAdapter;
-import com.android.car.ui.recyclerview.CarUiRecyclerView;
-import com.android.car.ui.toolbar.NavButtonMode;
-import com.android.car.ui.toolbar.Toolbar;
-import com.android.car.ui.toolbar.ToolbarController;
-import com.android.car.ui.utils.CarUiUtils;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.baselayout.Insets;
+import org.codelinaro.bike.ui.baselayout.InsetsChangedListener;
+import org.codelinaro.bike.ui.recyclerview.CarUiContentListItem;
+import org.codelinaro.bike.ui.recyclerview.CarUiListItem;
+import org.codelinaro.bike.ui.recyclerview.CarUiListItemAdapter;
+import org.codelinaro.bike.ui.recyclerview.CarUiRecyclerView;
+import org.codelinaro.bike.ui.toolbar.NavButtonMode;
+import org.codelinaro.bike.ui.toolbar.Toolbar;
+import org.codelinaro.bike.ui.toolbar.ToolbarController;
+import org.codelinaro.bike.ui.utils.CarUiUtils;
 
 import java.util.ArrayList;
 import java.util.Collections;

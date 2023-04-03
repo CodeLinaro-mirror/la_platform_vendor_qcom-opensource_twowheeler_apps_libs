@@ -13,11 +13,17 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.core;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.core;
 
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
-import static com.android.car.ui.utils.CarUiUtils.getThemeBoolean;
-import static com.android.car.ui.utils.CarUiUtils.requireViewByRefId;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.utils.CarUiUtils.getThemeBoolean;
+import static org.codelinaro.bike.ui.utils.CarUiUtils.requireViewByRefId;
 
 import android.annotation.TargetApi;
 import android.app.Activity;
@@ -28,11 +34,11 @@ import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentActivity;
 
-import com.android.car.ui.R;
-import com.android.car.ui.baselayout.Insets;
-import com.android.car.ui.baselayout.InsetsChangedListener;
-import com.android.car.ui.pluginsupport.PluginFactorySingleton;
-import com.android.car.ui.toolbar.ToolbarController;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.baselayout.Insets;
+import org.codelinaro.bike.ui.baselayout.InsetsChangedListener;
+import org.codelinaro.bike.ui.pluginsupport.PluginFactorySingleton;
+import org.codelinaro.bike.ui.toolbar.ToolbarController;
 
 import java.util.Map;
 import java.util.WeakHashMap;

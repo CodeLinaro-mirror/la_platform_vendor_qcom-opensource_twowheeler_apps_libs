@@ -13,8 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.ui.preference;
+package org.codelinaro.bike.ui.preference;
 
 import android.app.AlertDialog;
 import android.os.Bundle;
@@ -28,7 +34,7 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.preference.EditTextPreference;
 
-import com.android.car.ui.utils.CarUiUtils;
+import org.codelinaro.bike.ui.utils.CarUiUtils;
 
 /**
  * Presents a dialog with an {@link EditText} associated with an {@link EditTextPreference}.

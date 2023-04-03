@@ -13,10 +13,16 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.toolbar;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.toolbar;
 
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
-import static com.android.car.ui.utils.CarUiUtils.requireViewByRefId;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.utils.CarUiUtils.requireViewByRefId;
 
 import android.annotation.TargetApi;
 import android.content.Context;
@@ -33,7 +39,7 @@ import androidx.annotation.LayoutRes;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import com.android.car.ui.R;
+import org.codelinaro.bike.ui.R;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -63,7 +69,7 @@ public class TabLayout extends LinearLayout {
     @LayoutRes
     private final int mTabLayoutRes;
     @NonNull
-    private List<com.android.car.ui.toolbar.Tab> mTabs = Collections.emptyList();
+    private List<org.codelinaro.bike.ui.toolbar.Tab> mTabs = Collections.emptyList();
     private int mSelectedTab = -1;
 
     public TabLayout(@NonNull Context context) {
@@ -85,7 +91,7 @@ public class TabLayout extends LinearLayout {
     }
 
     /** Sets the tabs to show */
-    public void setTabs(List<com.android.car.ui.toolbar.Tab> tabs, int selectedTab) {
+    public void setTabs(List<org.codelinaro.bike.ui.toolbar.Tab> tabs, int selectedTab) {
         if (tabs == null) {
             mTabs = Collections.emptyList();
         } else {
@@ -95,7 +101,7 @@ public class TabLayout extends LinearLayout {
         recreateViews();
     }
 
-    public List<com.android.car.ui.toolbar.Tab> getTabs() {
+    public List<org.codelinaro.bike.ui.toolbar.Tab> getTabs() {
         return mTabs;
     }
 
@@ -129,8 +135,8 @@ public class TabLayout extends LinearLayout {
         presentTabView(oldPosition);
         presentTabView(position);
 
-        com.android.car.ui.toolbar.Tab tab = mTabs.get(position);
-        Consumer<com.android.car.ui.toolbar.Tab> listener = tab.getSelectedListener();
+        org.codelinaro.bike.ui.toolbar.Tab tab = mTabs.get(position);
+        Consumer<org.codelinaro.bike.ui.toolbar.Tab> listener = tab.getSelectedListener();
         if (listener != null) {
             listener.accept(tab);
         }
@@ -151,7 +157,7 @@ public class TabLayout extends LinearLayout {
             throw new IllegalArgumentException("Tab position is invalid: " + position);
         }
         View tabView = getChildAt(position);
-        com.android.car.ui.toolbar.Tab tab = mTabs.get(position);
+        org.codelinaro.bike.ui.toolbar.Tab tab = mTabs.get(position);
         ImageView iconView = requireViewByRefId(tabView, R.id.car_ui_toolbar_tab_item_icon);
         TextView textView = requireViewByRefId(tabView, R.id.car_ui_toolbar_tab_item_text);
 
@@ -175,7 +181,7 @@ public class TabLayout extends LinearLayout {
     /**
      * Tab entity.
      *
-     * @deprecated Use {@link com.android.car.ui.toolbar.Tab} instead.
+     * @deprecated Use {@link org.codelinaro.bike.ui.toolbar.Tab} instead.
      */
     @Deprecated
     public static class Tab {

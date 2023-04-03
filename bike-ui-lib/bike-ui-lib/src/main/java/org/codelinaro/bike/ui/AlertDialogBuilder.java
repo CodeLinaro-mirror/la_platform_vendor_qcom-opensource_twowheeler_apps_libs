@@ -13,14 +13,20 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui;
 
 import static android.view.WindowInsets.Type.ime;
 
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.ADD_DESC_TITLE_TO_CONTENT_AREA;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.ADD_DESC_TO_CONTENT_AREA;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_ACTION;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.ADD_DESC_TITLE_TO_CONTENT_AREA;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.ADD_DESC_TO_CONTENT_AREA;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_ACTION;
 
 import android.annotation.TargetApi;
 import android.app.AlertDialog;
@@ -56,9 +62,11 @@ import androidx.annotation.StringRes;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.android.car.ui.recyclerview.CarUiListItemAdapter;
-import com.android.car.ui.recyclerview.CarUiRadioButtonListItemAdapter;
-import com.android.car.ui.utils.CarUiUtils;
+import org.codelinaro.bike.ui.recyclerview.CarUiListItemAdapter;
+import org.codelinaro.bike.ui.recyclerview.CarUiRadioButtonListItemAdapter;
+import org.codelinaro.bike.ui.utils.CarUiUtils;
+
+import com.android.car.ui.FocusParkingView;
 
 /**
  * Wrapper for AlertDialog.Builder
@@ -440,7 +448,7 @@ public class AlertDialogBuilder {
     }
 
     /**
-     * Display all the {@link com.android.car.ui.recyclerview.CarUiListItem CarUiListItems} in a
+     * Display all the {@link org.codelinaro.bike.ui.recyclerview.CarUiListItem CarUiListItems} in a
      * {@link CarUiListItemAdapter}. You should set click listeners on the CarUiListItems as
      * opposed to a callback in this function.
      */

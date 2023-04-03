@@ -13,7 +13,13 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.recyclerview;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.recyclerview;
 
 import android.content.Context;
 import android.view.View;
@@ -24,8 +30,8 @@ import androidx.annotation.VisibleForTesting;
 import androidx.recyclerview.widget.LinearSmoothScroller;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.android.car.ui.R;
-import com.android.car.ui.utils.CarUiUtils;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.utils.CarUiUtils;
 
 /**
  * Code drop from {androidx.car.widget.CarUiSmoothScroller}

@@ -13,13 +13,19 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.pluginsupport;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.pluginsupport;
 
 import static android.content.pm.PackageManager.COMPONENT_ENABLED_STATE_ENABLED;
 import static android.content.pm.PackageManager.MATCH_ALL;
 import static android.content.pm.PackageManager.MATCH_DISABLED_COMPONENTS;
 
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
 
 import static java.util.Objects.requireNonNull;
 
@@ -41,7 +47,7 @@ import androidx.annotation.Nullable;
 import androidx.annotation.RequiresApi;
 import androidx.annotation.VisibleForTesting;
 
-import com.android.car.ui.R;
+import org.codelinaro.bike.ui.R;
 
 import java.io.File;
 import java.lang.reflect.Method;
@@ -120,7 +126,7 @@ public final class PluginFactorySingleton {
         // only happen if the plugin was added as a library to the apk
         try {
             Class<?> oemApiUtilClass = Class
-                    .forName("com.android.car.ui.pluginsupport.OemApiUtil");
+                    .forName("org.codelinaro.bike.ui.pluginsupport.OemApiUtil");
             Method getPluginFactoryMethod = oemApiUtilClass.getDeclaredMethod(
                     "getPluginFactory", Context.class, String.class);
             getPluginFactoryMethod.setAccessible(true);
@@ -181,7 +187,7 @@ public final class PluginFactorySingleton {
 
         try {
             Class<?> oemApiUtilClass = adapterClassLoader
-                    .loadClass("com.android.car.ui.pluginsupport.OemApiUtil");
+                    .loadClass("org.codelinaro.bike.ui.pluginsupport.OemApiUtil");
             Method getPluginFactoryMethod = oemApiUtilClass.getDeclaredMethod(
                     "getPluginFactory", Context.class, String.class);
             getPluginFactoryMethod.setAccessible(true);

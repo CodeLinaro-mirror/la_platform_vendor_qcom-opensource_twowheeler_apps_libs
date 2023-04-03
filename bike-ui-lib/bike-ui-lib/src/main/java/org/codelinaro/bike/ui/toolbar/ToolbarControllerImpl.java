@@ -13,16 +13,22 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.ui.toolbar;
+package org.codelinaro.bike.ui.toolbar;
 
 import static android.view.View.GONE;
 import static android.view.View.INVISIBLE;
 import static android.view.View.VISIBLE;
 
-import static com.android.car.ui.core.CarUi.TARGET_API_R;
-import static com.android.car.ui.utils.CarUiUtils.findViewByRefId;
-import static com.android.car.ui.utils.CarUiUtils.requireViewByRefId;
+import static org.codelinaro.bike.ui.core.CarUi.TARGET_API_R;
+import static org.codelinaro.bike.ui.utils.CarUiUtils.findViewByRefId;
+import static org.codelinaro.bike.ui.utils.CarUiUtils.requireViewByRefId;
 
 import android.annotation.TargetApi;
 import android.app.Activity;
@@ -43,15 +49,15 @@ import androidx.annotation.StringRes;
 import androidx.annotation.XmlRes;
 import androidx.core.content.ContextCompat;
 
-import com.android.car.ui.AlertDialogBuilder;
-import com.android.car.ui.CarUiText;
-import com.android.car.ui.R;
-import com.android.car.ui.imewidescreen.CarUiImeSearchListItem;
-import com.android.car.ui.recyclerview.CarUiContentListItem;
-import com.android.car.ui.recyclerview.CarUiListItem;
-import com.android.car.ui.recyclerview.CarUiListItemAdapter;
-import com.android.car.ui.utils.CarUiUtils;
-import com.android.car.ui.widget.CarUiTextView;
+import org.codelinaro.bike.ui.AlertDialogBuilder;
+import org.codelinaro.bike.ui.CarUiText;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.imewidescreen.CarUiImeSearchListItem;
+import org.codelinaro.bike.ui.recyclerview.CarUiContentListItem;
+import org.codelinaro.bike.ui.recyclerview.CarUiListItem;
+import org.codelinaro.bike.ui.recyclerview.CarUiListItemAdapter;
+import org.codelinaro.bike.ui.utils.CarUiUtils;
+import org.codelinaro.bike.ui.widget.CarUiTextView;
 
 import java.util.ArrayList;
 import java.util.Collections;

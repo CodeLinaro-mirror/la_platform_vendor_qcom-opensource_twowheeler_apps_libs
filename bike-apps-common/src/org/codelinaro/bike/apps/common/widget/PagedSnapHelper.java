@@ -13,8 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.apps.common.widget;
+package org.codelinaro.bike.apps.common.widget;
 
 import android.content.Context;
 import android.view.View;
@@ -26,7 +32,7 @@ import androidx.recyclerview.widget.OrientationHelper;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.RecyclerView.LayoutManager;
 
-import com.android.car.apps.common.util.PagedSmoothScroller;
+import org.codelinaro.bike.apps.common.util.PagedSmoothScroller;
 
 /**
  * Inspired by {@link androidx.car.widget.PagedSnapHelper}

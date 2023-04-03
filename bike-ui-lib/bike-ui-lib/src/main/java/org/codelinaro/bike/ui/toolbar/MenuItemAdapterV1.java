@@ -13,16 +13,22 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.ui.toolbar;
+package org.codelinaro.bike.ui.toolbar;
 
 import androidx.annotation.NonNull;
 
 import com.android.car.ui.plugin.oemapis.toolbar.MenuItemOEMV1;
-import com.android.car.ui.utils.CarUiUtils;
+import org.codelinaro.bike.ui.utils.CarUiUtils;
 
 /**
- * Adapts a {@link com.android.car.ui.toolbar.MenuItem} into a
+ * Adapts a {@link org.codelinaro.bike.ui.toolbar.MenuItem} into a
  * {@link com.android.car.ui.plugin.oemapis.toolbar.MenuItemOEMV1}
  */
 public class MenuItemAdapterV1 {

@@ -13,7 +13,13 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.apps.common;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.apps.common;
 
 import android.content.Context;
 import android.graphics.Bitmap;
@@ -150,7 +156,7 @@ public class CrossfadeImageView extends FrameLayout {
 
     /**
      * Sets the additional image scale. See {@link
-     * com.android.car.apps.common.CropAlignedImageView#setImageAdditionalScale(float)}
+     * org.codelinaro.bike.apps.common.CropAlignedImageView#setImageAdditionalScale(float)}
      * for more details.
      */
     public void setImageAdditionalScale(float scale) {

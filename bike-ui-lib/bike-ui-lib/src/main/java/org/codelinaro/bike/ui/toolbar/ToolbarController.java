@@ -13,8 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.ui.toolbar;
+package org.codelinaro.bike.ui.toolbar;
 
 import android.graphics.drawable.Drawable;
 import android.view.View;
@@ -25,10 +31,10 @@ import androidx.annotation.Nullable;
 import androidx.annotation.StringRes;
 import androidx.annotation.XmlRes;
 
-import com.android.car.ui.CarUiText;
-import com.android.car.ui.imewidescreen.CarUiImeSearchListItem;
-import com.android.car.ui.recyclerview.CarUiListItem;
-import com.android.car.ui.toolbar.SearchConfig.SearchConfigBuilder;
+import org.codelinaro.bike.ui.CarUiText;
+import org.codelinaro.bike.ui.imewidescreen.CarUiImeSearchListItem;
+import org.codelinaro.bike.ui.recyclerview.CarUiListItem;
+import org.codelinaro.bike.ui.toolbar.SearchConfig.SearchConfigBuilder;
 
 import java.util.List;
 import java.util.function.Consumer;
@@ -335,7 +341,7 @@ public interface ToolbarController {
      *
      * @deprecated Instead of using setState(), simply add the elements you want to see when
      * you want to see them. The back button visibility can be controlled with the
-     * {@link com.android.car.ui.toolbar.Toolbar.NavButtonMode#DISABLED} enum,
+     * {@link org.codelinaro.bike.ui.toolbar.Toolbar.NavButtonMode#DISABLED} enum,
      * and the search bar can also be controlled with the {@link SearchMode} enum.
      */
     @Deprecated

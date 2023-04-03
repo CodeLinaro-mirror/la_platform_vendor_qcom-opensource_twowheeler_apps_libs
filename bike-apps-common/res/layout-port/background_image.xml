@@ -14,11 +14,17 @@
   ~ See the License for the specific language governing permissions and
   ~ limitations under the License.
   -->
+<!--
+    Changes from Qualcomm Innovation Center are provided under the following license:
+
+    Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+    SPDX-License-Identifier: BSD-3-Clause-Clear
+-->
 <merge
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
-    <com.android.car.apps.common.CrossfadeImageView
+    <org.codelinaro.bike.apps.common.CrossfadeImageView
         android:id="@+id/background_image_image"
         android:layout_width="0dp"
         android:layout_height="0dp"

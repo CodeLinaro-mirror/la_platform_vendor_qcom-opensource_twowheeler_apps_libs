@@ -13,9 +13,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.recyclerview;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.recyclerview;
 
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
 
 import android.annotation.TargetApi;
 import android.content.Context;
@@ -45,8 +51,8 @@ import com.android.car.ui.plugin.oemapis.recyclerview.OnScrollListenerOEMV1;
 import com.android.car.ui.plugin.oemapis.recyclerview.RecyclerViewAttributesOEMV1;
 import com.android.car.ui.plugin.oemapis.recyclerview.RecyclerViewOEMV1;
 import com.android.car.ui.plugin.oemapis.recyclerview.ViewHolderOEMV1;
-import com.android.car.ui.preference.PreferenceFragment.AndroidxRecyclerViewProvider;
-import com.android.car.ui.recyclerview.RecyclerViewAdapterAdapterV1.ViewHolderAdapterV1;
+import org.codelinaro.bike.ui.preference.PreferenceFragment.AndroidxRecyclerViewProvider;
+import org.codelinaro.bike.ui.recyclerview.RecyclerViewAdapterAdapterV1.ViewHolderAdapterV1;
 
 import java.util.ArrayList;
 import java.util.List;

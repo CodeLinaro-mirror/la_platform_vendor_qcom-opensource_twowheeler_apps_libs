@@ -13,8 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.apps.common.imaging;
+package org.codelinaro.bike.apps.common.imaging;
 
 
 import static androidx.core.util.Preconditions.checkNotNull;
@@ -28,8 +34,8 @@ import android.util.Size;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import com.android.car.apps.common.R;
-import com.android.car.apps.common.UriUtils;
+import org.codelinaro.bike.apps.common.R;
+import org.codelinaro.bike.apps.common.UriUtils;
 
 import java.util.Objects;
 import java.util.function.BiConsumer;

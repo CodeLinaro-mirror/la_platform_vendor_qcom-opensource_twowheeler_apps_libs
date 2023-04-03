@@ -13,19 +13,25 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.ui.imewidescreen;
+package org.codelinaro.bike.ui.imewidescreen;
 
 import android.graphics.drawable.BitmapDrawable;
 import android.graphics.drawable.Drawable;
 
 import androidx.annotation.Nullable;
 
-import com.android.car.ui.recyclerview.CarUiContentListItem;
+import org.codelinaro.bike.ui.recyclerview.CarUiContentListItem;
 
 /**
  * Definition of list items that can be inserted into
- * {@link com.android.car.ui.recyclerview.CarUiListItemAdapter}. This class is used to display the
+ * {@link org.codelinaro.bike.ui.recyclerview.CarUiListItemAdapter}. This class is used to display the
  * search items in the template for wide screen mode.
  *
  * The class is used to pass application icon resources ids to the IME for rendering in its

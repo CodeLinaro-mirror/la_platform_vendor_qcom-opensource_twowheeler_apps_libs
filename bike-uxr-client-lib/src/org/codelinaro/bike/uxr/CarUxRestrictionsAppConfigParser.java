@@ -13,7 +13,13 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.uxr;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.uxr;
 
 import android.content.Context;
 import android.content.res.TypedArray;
@@ -25,7 +31,7 @@ import android.view.View;
 
 import androidx.annotation.XmlRes;
 
-import com.android.car.uxr.CarUxRestrictionsAppConfig.ListConfig;
+import org.codelinaro.bike.uxr.CarUxRestrictionsAppConfig.ListConfig;
 
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;

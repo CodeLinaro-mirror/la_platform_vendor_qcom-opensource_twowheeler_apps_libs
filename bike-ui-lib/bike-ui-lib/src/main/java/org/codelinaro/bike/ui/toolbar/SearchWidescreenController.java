@@ -13,25 +13,31 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.toolbar;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.toolbar;
 
 import static android.view.WindowInsets.Type.ime;
 
-import static com.android.car.ui.core.CarUi.TARGET_API_R;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.CONTENT_AREA_SURFACE_DISPLAY_ID;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.CONTENT_AREA_SURFACE_HEIGHT;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.CONTENT_AREA_SURFACE_HOST_TOKEN;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.CONTENT_AREA_SURFACE_PACKAGE;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.CONTENT_AREA_SURFACE_WIDTH;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.SEARCH_RESULT_ITEM_ID_LIST;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.SEARCH_RESULT_SUPPLEMENTAL_ICON_ID_LIST;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_ACTION;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_CLEAR_DATA_ACTION;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_EXTRACTED_TEXT_ICON;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_ON_BACK_CLICKED_ACTION;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_POST_LOAD_SEARCH_RESULTS_ACTION;
-import static com.android.car.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_SEARCH_RESULTS;
-import static com.android.car.ui.utils.CarUiUtils.getBooleanSystemProperty;
+import static org.codelinaro.bike.ui.core.CarUi.TARGET_API_R;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.CONTENT_AREA_SURFACE_DISPLAY_ID;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.CONTENT_AREA_SURFACE_HEIGHT;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.CONTENT_AREA_SURFACE_HOST_TOKEN;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.CONTENT_AREA_SURFACE_PACKAGE;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.CONTENT_AREA_SURFACE_WIDTH;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.SEARCH_RESULT_ITEM_ID_LIST;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.SEARCH_RESULT_SUPPLEMENTAL_ICON_ID_LIST;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_ACTION;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_CLEAR_DATA_ACTION;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_EXTRACTED_TEXT_ICON;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_ON_BACK_CLICKED_ACTION;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_POST_LOAD_SEARCH_RESULTS_ACTION;
+import static org.codelinaro.bike.ui.imewidescreen.CarUiImeWideScreenController.WIDE_SCREEN_SEARCH_RESULTS;
+import static org.codelinaro.bike.ui.utils.CarUiUtils.getBooleanSystemProperty;
 
 import android.content.ContentValues;
 import android.content.Context;
@@ -57,14 +63,14 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.RequiresApi;
 
-import com.android.car.ui.CarUiText;
-import com.android.car.ui.R;
-import com.android.car.ui.core.SearchResultsProvider;
-import com.android.car.ui.imewidescreen.CarUiImeSearchListItem;
-import com.android.car.ui.recyclerview.CarUiContentListItem;
-import com.android.car.ui.recyclerview.CarUiRecyclerView;
-import com.android.car.ui.toolbar.SearchConfig.OnBackClickedListener;
-import com.android.car.ui.utils.CarUiUtils;
+import org.codelinaro.bike.ui.CarUiText;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.core.SearchResultsProvider;
+import org.codelinaro.bike.ui.imewidescreen.CarUiImeSearchListItem;
+import org.codelinaro.bike.ui.recyclerview.CarUiContentListItem;
+import org.codelinaro.bike.ui.recyclerview.CarUiRecyclerView;
+import org.codelinaro.bike.ui.toolbar.SearchConfig.OnBackClickedListener;
+import org.codelinaro.bike.ui.utils.CarUiUtils;
 
 import java.util.List;
 import java.util.function.BiConsumer;

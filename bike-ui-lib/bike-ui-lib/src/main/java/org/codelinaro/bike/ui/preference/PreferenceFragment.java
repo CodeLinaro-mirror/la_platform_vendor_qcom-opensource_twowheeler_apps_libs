@@ -13,11 +13,17 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.ui.preference;
+package org.codelinaro.bike.ui.preference;
 
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
-import static com.android.car.ui.utils.CarUiUtils.requireViewByRefId;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.utils.CarUiUtils.requireViewByRefId;
 
 import android.content.Context;
 import android.os.Bundle;
@@ -47,14 +53,14 @@ import androidx.preference.TwoStatePreference;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.android.car.ui.FocusArea;
-import com.android.car.ui.R;
-import com.android.car.ui.baselayout.Insets;
-import com.android.car.ui.baselayout.InsetsChangedListener;
-import com.android.car.ui.core.CarUi;
-import com.android.car.ui.recyclerview.CarUiRecyclerView;
-import com.android.car.ui.toolbar.Toolbar;
-import com.android.car.ui.toolbar.ToolbarController;
-import com.android.car.ui.utils.CarUiUtils;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.baselayout.Insets;
+import org.codelinaro.bike.ui.baselayout.InsetsChangedListener;
+import org.codelinaro.bike.ui.core.CarUi;
+import org.codelinaro.bike.ui.recyclerview.CarUiRecyclerView;
+import org.codelinaro.bike.ui.toolbar.Toolbar;
+import org.codelinaro.bike.ui.toolbar.ToolbarController;
+import org.codelinaro.bike.ui.utils.CarUiUtils;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;
@@ -93,7 +99,7 @@ public abstract class PreferenceFragment extends PreferenceFragmentCompat implem
 
     private static final String TAG = "CarUiPreferenceFragment";
     private static final String DIALOG_FRAGMENT_TAG =
-            "com.android.car.ui.PreferenceFragment.DIALOG";
+            "org.codelinaro.bike.ui.PreferenceFragment.DIALOG";
 
     @NonNull
     private CarUiRecyclerView mCarUiRecyclerView;

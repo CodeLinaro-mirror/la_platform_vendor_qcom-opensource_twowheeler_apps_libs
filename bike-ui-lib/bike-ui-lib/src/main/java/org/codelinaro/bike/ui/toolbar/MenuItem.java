@@ -13,12 +13,18 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.toolbar;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.toolbar;
 
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
 
 import android.annotation.TargetApi;
-import android.car.drivingstate.CarUxRestrictions;
+import codelinaro.bike.drivingstate.BikeUxRestrictions;
 import android.content.Context;
 import android.graphics.drawable.Drawable;
 import android.view.View;
@@ -27,8 +33,8 @@ import android.widget.Toast;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 
-import com.android.car.ui.R;
-import com.android.car.ui.utils.CarUxRestrictionsUtil;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.utils.CarUxRestrictionsUtil;
 
 import java.lang.ref.WeakReference;
 
@@ -60,10 +66,10 @@ public class MenuItem {
     private final boolean mShowIconAndTitle;
     private final boolean mIsTinted;
     private final boolean mIsPrimary;
-    @CarUxRestrictions.CarUxRestrictionsInfo
+    @BikeUxRestrictions.CarUxRestrictionsInfo
 
     private int mId;
-    private CarUxRestrictions mCurrentRestrictions;
+    private BikeUxRestrictions mCurrentRestrictions;
     // This is a WeakReference to allow the Toolbar (and by extension, the whole screen
     // the toolbar is on) to be garbage-collected if the MenuItem is held past the
     // lifecycle of the toolbar.
@@ -227,14 +233,14 @@ public class MenuItem {
     }
 
     /** Sets the UxRestrictions of this MenuItem. */
-    public void setUxRestrictions(@CarUxRestrictions.CarUxRestrictionsInfo int uxRestrictions) {
+    public void setUxRestrictions(@BikeUxRestrictions.CarUxRestrictionsInfo int uxRestrictions) {
         if (mUxRestrictions != uxRestrictions) {
             mUxRestrictions = uxRestrictions;
             update();
         }
     }
 
-    @CarUxRestrictions.CarUxRestrictionsInfo
+    @BikeUxRestrictions.CarUxRestrictionsInfo
     public int getUxRestrictions() {
         return mUxRestrictions;
     }
@@ -347,8 +353,8 @@ public class MenuItem {
         private boolean mIsSearch = false;
         private boolean mIsSettings = false;
         private boolean mIsPrimary = false;
-        @CarUxRestrictions.CarUxRestrictionsInfo
-        private int mUxRestrictions = CarUxRestrictions.UX_RESTRICTIONS_BASELINE;
+        @BikeUxRestrictions.CarUxRestrictionsInfo
+        private int mUxRestrictions = BikeUxRestrictions.UX_RESTRICTIONS_BASELINE;
 
         public Builder(Context c) {
             // Must use getApplicationContext to avoid leaking activities when the MenuItem
@@ -534,11 +540,11 @@ public class MenuItem {
         }
 
         /**
-         * Sets under what {@link android.car.drivingstate.CarUxRestrictions.CarUxRestrictionsInfo}
+         * Sets under what {@link codelinaro.bike.drivingstate.BikeUxRestrictions.CarUxRestrictionsInfo}
          * the MenuItem should be restricted.
          */
         public Builder setUxRestrictions(
-                @CarUxRestrictions.CarUxRestrictionsInfo int restrictions) {
+                @BikeUxRestrictions.CarUxRestrictionsInfo int restrictions) {
             mUxRestrictions = restrictions;
             return this;
         }
@@ -566,7 +572,7 @@ public class MenuItem {
          *
          * <p>The advantage of this over creating your own is getting an OEM-styled settings icon,
          * and that the MenuItem will be restricted based on
-         * {@link CarUxRestrictions#UX_RESTRICTIONS_NO_SETUP}
+         * {@link BikeUxRestrictions#UX_RESTRICTIONS_NO_SETUP}
          *
          * <p>If using this, you should only change the id, visibility, or onClickListener.
          */
@@ -576,7 +582,7 @@ public class MenuItem {
             mIsSettings = true;
             setTitle(mSettingsTitle);
             setIcon(mSettingsIcon);
-            setUxRestrictions(CarUxRestrictions.UX_RESTRICTIONS_NO_SETUP);
+            setUxRestrictions(BikeUxRestrictions.UX_RESTRICTIONS_NO_SETUP);
             return this;
         }
 

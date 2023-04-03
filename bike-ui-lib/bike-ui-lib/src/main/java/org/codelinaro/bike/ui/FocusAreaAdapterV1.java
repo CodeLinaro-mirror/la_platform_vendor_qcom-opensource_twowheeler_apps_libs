@@ -13,11 +13,18 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui;
 
 import android.view.View;
 import android.widget.LinearLayout;
 
+import com.android.car.ui.FocusArea;
 import com.android.car.ui.plugin.oemapis.FocusAreaOEMV1;
 
 /**

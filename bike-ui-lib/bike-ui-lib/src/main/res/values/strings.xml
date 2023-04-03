@@ -13,6 +13,12 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 -->
+<!--
+    Changes from Qualcomm Innovation Center are provided under the following license:
+
+    Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+    SPDX-License-Identifier: BSD-3-Clause-Clear
+-->
 <resources>
     <!--
     Configuration for a default scrollbar for the CarUiRecyclerView. This component must inherit
@@ -23,7 +29,7 @@ limitations under the License.
     <string name="car_ui_scrollbar_component" translatable="false"/>
     <!-- Search hint, displayed inside the search box [CHAR LIMIT=50] -->
     <string name="car_ui_toolbar_default_search_hint">Search&#8230;</string>
-    <!-- CarUxRestrictions Utility -->
+    <!-- BikeUxRestrictions Utility -->
     <string name="car_ui_ellipsis" translatable="false">&#8230;</string>
     <!-- Content description for car ui recycler view scroll bar down arrow [CHAR LIMIT=30] -->
     <string name="car_ui_scrollbar_page_down_button">Scroll down</string>
@@ -80,6 +86,6 @@ limitations under the License.
 
     <!-- Authority of content provider in the CarUi plugin. -->
     <string name="car_ui_plugin_package_provider_authority_name" translatable="false">
-        com.android.car.ui.plugin
+        org.codelinaro.bike.ui.plugin
     </string>
 </resources>

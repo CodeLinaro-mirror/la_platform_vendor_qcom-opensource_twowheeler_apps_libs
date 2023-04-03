@@ -13,9 +13,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.pluginsupport;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.pluginsupport;
 
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
 
 import android.annotation.TargetApi;
 import android.content.Context;
@@ -27,23 +33,23 @@ import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.android.car.ui.FocusArea;
-import com.android.car.ui.FocusAreaAdapterV1;
+import org.codelinaro.bike.ui.FocusAreaAdapterV1;
 import com.android.car.ui.FocusParkingView;
-import com.android.car.ui.FocusParkingViewAdapterV1;
-import com.android.car.ui.appstyledview.AppStyledViewController;
-import com.android.car.ui.appstyledview.AppStyledViewControllerAdapterV1;
-import com.android.car.ui.appstyledview.AppStyledViewControllerImpl;
-import com.android.car.ui.baselayout.Insets;
-import com.android.car.ui.baselayout.InsetsChangedListener;
+import org.codelinaro.bike.ui.FocusParkingViewAdapterV1;
+import org.codelinaro.bike.ui.appstyledview.AppStyledViewController;
+import org.codelinaro.bike.ui.appstyledview.AppStyledViewControllerAdapterV1;
+import org.codelinaro.bike.ui.appstyledview.AppStyledViewControllerImpl;
+import org.codelinaro.bike.ui.baselayout.Insets;
+import org.codelinaro.bike.ui.baselayout.InsetsChangedListener;
 import com.android.car.ui.plugin.oemapis.InsetsOEMV1;
 import com.android.car.ui.plugin.oemapis.PluginFactoryOEMV1;
 import com.android.car.ui.plugin.oemapis.appstyledview.AppStyledViewControllerOEMV1;
 import com.android.car.ui.plugin.oemapis.toolbar.ToolbarControllerOEMV1;
-import com.android.car.ui.recyclerview.CarUiListItem;
-import com.android.car.ui.recyclerview.CarUiRecyclerView;
-import com.android.car.ui.toolbar.ToolbarController;
-import com.android.car.ui.toolbar.ToolbarControllerAdapterV1;
-import com.android.car.ui.widget.CarUiTextView;
+import org.codelinaro.bike.ui.recyclerview.CarUiListItem;
+import org.codelinaro.bike.ui.recyclerview.CarUiRecyclerView;
+import org.codelinaro.bike.ui.toolbar.ToolbarController;
+import org.codelinaro.bike.ui.toolbar.ToolbarControllerAdapterV1;
+import org.codelinaro.bike.ui.widget.CarUiTextView;
 
 import java.util.List;
 

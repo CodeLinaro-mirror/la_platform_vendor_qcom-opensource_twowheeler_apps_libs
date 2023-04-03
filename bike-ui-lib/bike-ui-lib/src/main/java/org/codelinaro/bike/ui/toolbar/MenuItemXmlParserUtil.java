@@ -13,9 +13,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.toolbar;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.toolbar;
 
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
 
 import android.annotation.TargetApi;
 import android.app.Activity;
@@ -29,8 +35,8 @@ import android.view.View;
 
 import androidx.annotation.XmlRes;
 
-import com.android.car.ui.R;
-import com.android.car.ui.utils.CarUiUtils;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.utils.CarUiUtils;
 
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;

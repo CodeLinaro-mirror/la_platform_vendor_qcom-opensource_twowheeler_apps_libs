@@ -13,14 +13,20 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.toolbar;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.toolbar;
 
 /**
  * This is a legacy toolbar class, that now no longer functions as a toolbar, but instead
  * just holds deprecated inner classes.
  *
  * @deprecated Instead of creating this class, use Theme.CarUi.WithToolbar, and get access to it
- * via {@link com.android.car.ui.core.CarUi#requireToolbar(android.app.Activity)}
+ * via {@link org.codelinaro.bike.ui.core.CarUi#requireToolbar(android.app.Activity)}
  */
 @Deprecated
 public final class Toolbar {

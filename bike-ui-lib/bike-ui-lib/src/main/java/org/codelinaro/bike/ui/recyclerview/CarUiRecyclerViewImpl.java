@@ -13,10 +13,16 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.recyclerview;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.recyclerview;
 
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
-import static com.android.car.ui.utils.CarUiUtils.requireViewByRefId;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.utils.CarUiUtils.requireViewByRefId;
 import static com.android.car.ui.utils.RotaryConstants.ROTARY_CONTAINER;
 import static com.android.car.ui.utils.RotaryConstants.ROTARY_HORIZONTALLY_SCROLLABLE;
 import static com.android.car.ui.utils.RotaryConstants.ROTARY_VERTICALLY_SCROLLABLE;
@@ -24,7 +30,7 @@ import static com.android.car.ui.utils.ViewUtils.LazyLayoutView;
 import static com.android.car.ui.utils.ViewUtils.setRotaryScrollEnabled;
 
 import android.annotation.SuppressLint;
-import android.car.drivingstate.CarUxRestrictions;
+import codelinaro.bike.drivingstate.BikeUxRestrictions;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.text.TextUtils;
@@ -55,11 +61,11 @@ import androidx.recyclerview.widget.RecyclerView.OnChildAttachStateChangeListene
 import androidx.recyclerview.widget.RecyclerView.OnFlingListener;
 import androidx.recyclerview.widget.RecyclerView.ViewHolder;
 
-import com.android.car.ui.R;
-import com.android.car.ui.preference.PreferenceFragment.AndroidxRecyclerViewProvider;
-import com.android.car.ui.recyclerview.decorations.grid.GridDividerItemDecoration;
-import com.android.car.ui.recyclerview.decorations.linear.LinearDividerItemDecoration;
-import com.android.car.ui.utils.CarUxRestrictionsUtil;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.preference.PreferenceFragment.AndroidxRecyclerViewProvider;
+import org.codelinaro.bike.ui.recyclerview.decorations.grid.GridDividerItemDecoration;
+import org.codelinaro.bike.ui.recyclerview.decorations.linear.LinearDividerItemDecoration;
+import org.codelinaro.bike.ui.utils.CarUxRestrictionsUtil;
 
 import java.lang.reflect.Constructor;
 import java.lang.reflect.InvocationTargetException;
@@ -819,7 +825,7 @@ public final class CarUiRecyclerViewImpl extends FrameLayout
             CarUxRestrictionsUtil.OnUxRestrictionsChangedListener {
 
         @Override
-        public void onRestrictionsChanged(@NonNull CarUxRestrictions carUxRestrictions) {
+        public void onRestrictionsChanged(@NonNull BikeUxRestrictions carUxRestrictions) {
             Adapter<?> adapter = mRecyclerView.getAdapter();
             // If the adapter does not implement ItemCap, then the max items on it cannot be
             // updated.
@@ -829,7 +835,7 @@ public final class CarUiRecyclerViewImpl extends FrameLayout
 
             int maxItems = ItemCap.UNLIMITED;
             if ((carUxRestrictions.getActiveRestrictions()
-                    & CarUxRestrictions.UX_RESTRICTIONS_LIMIT_CONTENT)
+                    & BikeUxRestrictions.UX_RESTRICTIONS_LIMIT_CONTENT)
                     != 0) {
                 maxItems = carUxRestrictions.getMaxCumulativeContentItems();
             }

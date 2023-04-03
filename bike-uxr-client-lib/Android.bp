@@ -19,7 +19,7 @@ package {
 
 android_library {
 
-    name: "car-uxr-client-lib",
+    name: "bike-uxr-client-lib",
 
     srcs: ["src/**/*.java"],
 
@@ -28,7 +28,7 @@ android_library {
     },
 
     libs: [
-        "android.car-system-stubs",
+        "codelinaro.bike",
     ],
 
     min_sdk_version: "28", // P
@@ -38,6 +38,6 @@ android_library {
     static_libs: [
         "androidx.recyclerview_recyclerview",
         "androidx.lifecycle_lifecycle-common-java8",
-        "car-ui-lib",
+        "bike-ui-lib",
     ],
 }

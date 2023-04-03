@@ -50,8 +50,8 @@ android {
         }
     }
 
-    // This is the gradle equivalent of the libs: ["android.car"] in the Android.bp
-    useLibrary 'android.car'
+    // This is the gradle equivalent of the libs: ["codelinaro.bike"] in the Android.bp
+    useLibrary 'codelinaro.bike'
 }
 
 dependencies {

@@ -13,10 +13,16 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.apps.common;
+package org.codelinaro.bike.apps.common;
 
-import android.car.drivingstate.CarUxRestrictions;
+import codelinaro.bike.drivingstate.BikeUxRestrictions;
 import android.content.Context;
 import android.graphics.Rect;
 import android.text.method.TransformationMethod;
@@ -24,7 +30,7 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.widget.TextView;
 
-import com.android.car.ui.utils.CarUxRestrictionsUtil;
+import org.codelinaro.bike.ui.utils.CarUxRestrictionsUtil;
 
 /**
  * UX Restrictions compliant TextView.
@@ -42,7 +48,7 @@ import com.android.car.ui.utils.CarUxRestrictionsUtil;
  */
 public class UxrTextView extends TextView {
     private CarUxRestrictionsUtil mCarUxRestrictionsUtil;
-    private CarUxRestrictions mCarUxRestrictions;
+    private BikeUxRestrictions mCarUxRestrictions;
     private CarUxRestrictionsUtil.OnUxRestrictionsChangedListener mListener;
 
     public UxrTextView(Context context) {
@@ -70,7 +76,7 @@ public class UxrTextView extends TextView {
         mListener = this::updateCarUxRestrictions;
     }
 
-    private void updateCarUxRestrictions(CarUxRestrictions carUxRestrictions) {
+    private void updateCarUxRestrictions(BikeUxRestrictions carUxRestrictions) {
         mCarUxRestrictions = carUxRestrictions;
 
         // setTransformationMethod doesn't do anything when passed the same instance...

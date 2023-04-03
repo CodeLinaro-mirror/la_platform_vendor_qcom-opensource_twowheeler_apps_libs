@@ -13,14 +13,20 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.uxr;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.uxr;
 
 import androidx.annotation.Nullable;
 
 /**
  * An Interface to manipulate a view's drawable state.
  *
- * <p>Used by {@link com.android.car.ui.toolbar.MenuItem MenuItems} to make the views display
+ * <p>Used by {@link org.codelinaro.bike.ui.toolbar.MenuItem MenuItems} to make the views display
  * if they are ux restricted.
  */
 public interface DrawableStateView {

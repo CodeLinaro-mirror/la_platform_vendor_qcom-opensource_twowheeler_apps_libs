@@ -13,12 +13,18 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.ui.toolbar;
+package org.codelinaro.bike.ui.toolbar;
 
-import static com.android.car.ui.core.CarUi.TARGET_API_R;
-import static com.android.car.ui.utils.CarUiUtils.charSequenceToString;
-import static com.android.car.ui.utils.CarUiUtils.convertList;
+import static org.codelinaro.bike.ui.core.CarUi.TARGET_API_R;
+import static org.codelinaro.bike.ui.utils.CarUiUtils.charSequenceToString;
+import static org.codelinaro.bike.ui.utils.CarUiUtils.convertList;
 
 import static java.util.stream.Collectors.toList;
 
@@ -35,17 +41,17 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.core.content.ContextCompat;
 
-import com.android.car.ui.CarUiText;
-import com.android.car.ui.imewidescreen.CarUiImeSearchListItem;
+import org.codelinaro.bike.ui.CarUiText;
+import org.codelinaro.bike.ui.imewidescreen.CarUiImeSearchListItem;
 import com.android.car.ui.plugin.oemapis.toolbar.ImeSearchInterfaceOEMV1;
 import com.android.car.ui.plugin.oemapis.toolbar.MenuItemOEMV1;
 import com.android.car.ui.plugin.oemapis.toolbar.ToolbarControllerOEMV1;
-import com.android.car.ui.toolbar.Toolbar.OnBackListener;
-import com.android.car.ui.toolbar.Toolbar.OnSearchCompletedListener;
-import com.android.car.ui.toolbar.Toolbar.OnSearchListener;
-import com.android.car.ui.toolbar.Toolbar.OnTabSelectedListener;
-import com.android.car.ui.toolbar.Toolbar.State;
-import com.android.car.ui.utils.CarUiUtils;
+import org.codelinaro.bike.ui.toolbar.Toolbar.OnBackListener;
+import org.codelinaro.bike.ui.toolbar.Toolbar.OnSearchCompletedListener;
+import org.codelinaro.bike.ui.toolbar.Toolbar.OnSearchListener;
+import org.codelinaro.bike.ui.toolbar.Toolbar.OnTabSelectedListener;
+import org.codelinaro.bike.ui.toolbar.Toolbar.State;
+import org.codelinaro.bike.ui.utils.CarUiUtils;
 
 import java.util.ArrayList;
 import java.util.Collections;

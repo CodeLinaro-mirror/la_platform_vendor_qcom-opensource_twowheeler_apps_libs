@@ -14,6 +14,12 @@
   ~ See the License for the specific language governing permissions and
   ~ limitations under the License.
   -->
+<!--
+    Changes from Qualcomm Innovation Center are provided under the following license:
+
+    Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+    SPDX-License-Identifier: BSD-3-Clause-Clear
+-->
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -47,7 +53,7 @@
             android:layout_height="match_parent"
             android:tag="car_ui_top_inset"
             app:layout_constraintTop_toTopOf="parent">
-            <com.android.car.ui.baselayout.ClickBlockingView
+            <org.codelinaro.bike.ui.baselayout.ClickBlockingView
                 android:layout_width="0dp"
                 android:layout_height="0dp"
                 app:layout_constraintStart_toStartOf="parent"
@@ -123,7 +129,7 @@
                           style="@style/Widget.CarUi.Toolbar.Subtitle"/>
             </LinearLayout>
 
-            <com.android.car.ui.toolbar.TabLayout
+            <org.codelinaro.bike.ui.toolbar.TabLayout
                 android:id="@+id/car_ui_toolbar_tabs"
                 android:layout_width="wrap_content"
                 android:layout_height="0dp"

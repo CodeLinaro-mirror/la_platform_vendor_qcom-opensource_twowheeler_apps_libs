@@ -13,13 +13,19 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.toolbar;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.toolbar;
 
-import static com.android.car.ui.core.CarUi.TARGET_API_R;
-import static com.android.car.ui.utils.CarUiUtils.requireViewByRefId;
+import static org.codelinaro.bike.ui.core.CarUi.TARGET_API_R;
+import static org.codelinaro.bike.ui.utils.CarUiUtils.requireViewByRefId;
 
 import android.annotation.TargetApi;
-import android.car.drivingstate.CarUxRestrictions;
+import codelinaro.bike.drivingstate.BikeUxRestrictions;
 import android.content.Context;
 import android.graphics.drawable.Drawable;
 import android.text.Editable;
@@ -37,8 +43,8 @@ import android.widget.ImageView;
 import androidx.annotation.NonNull;
 import androidx.constraintlayout.widget.ConstraintLayout;
 
-import com.android.car.ui.R;
-import com.android.car.ui.utils.CarUxRestrictionsUtil;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.utils.CarUxRestrictionsUtil;
 
 import java.util.Collections;
 import java.util.Set;
@@ -332,9 +338,9 @@ public class SearchView extends ConstraintLayout {
             CarUxRestrictionsUtil.OnUxRestrictionsChangedListener {
 
         @Override
-        public void onRestrictionsChanged(@NonNull CarUxRestrictions carUxRestrictions) {
+        public void onRestrictionsChanged(@NonNull BikeUxRestrictions carUxRestrictions) {
             boolean isKeyboardRestricted = (carUxRestrictions.getActiveRestrictions()
-                    & CarUxRestrictions.UX_RESTRICTIONS_NO_KEYBOARD) != 0;
+                    & BikeUxRestrictions.UX_RESTRICTIONS_NO_KEYBOARD) != 0;
             if (isKeyboardRestricted) {
                 enableRestriction();
             } else if (!isKeyboardRestricted) {

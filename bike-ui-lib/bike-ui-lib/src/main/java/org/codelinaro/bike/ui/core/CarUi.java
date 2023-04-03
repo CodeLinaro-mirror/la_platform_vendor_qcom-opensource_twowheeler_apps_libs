@@ -13,10 +13,16 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.core;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.core;
 
-import static com.android.car.ui.core.BaseLayoutController.getBaseLayoutController;
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.core.BaseLayoutController.getBaseLayoutController;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
 
 import android.annotation.TargetApi;
 import android.app.Activity;
@@ -28,12 +34,12 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.android.car.ui.R;
-import com.android.car.ui.baselayout.Insets;
-import com.android.car.ui.baselayout.InsetsChangedListener;
-import com.android.car.ui.pluginsupport.PluginFactorySingleton;
-import com.android.car.ui.recyclerview.CarUiListItem;
-import com.android.car.ui.toolbar.ToolbarController;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.baselayout.Insets;
+import org.codelinaro.bike.ui.baselayout.InsetsChangedListener;
+import org.codelinaro.bike.ui.pluginsupport.PluginFactorySingleton;
+import org.codelinaro.bike.ui.recyclerview.CarUiListItem;
+import org.codelinaro.bike.ui.toolbar.ToolbarController;
 
 import java.util.List;
 import java.util.Objects;
@@ -53,14 +59,14 @@ public class CarUi {
     private CarUi() {}
 
     /**
-     * Gets a CarUi component, such as {@link com.android.car.ui.widget.CarUiTextView}, from the
+     * Gets a CarUi component, such as {@link org.codelinaro.bike.ui.widget.CarUiTextView}, from the
      * view hierarchy. The interfaces for these components don't extend View, so you can't
      * get them through findViewById().
      *
      * @param view The parent view. Its descendants will be searched for the component.
      * @param id The id of the component.
      * @param <T> The resulting type of the component, such as
-     *            {@link com.android.car.ui.widget.CarUiTextView}
+     *            {@link org.codelinaro.bike.ui.widget.CarUiTextView}
      * @return The component found, or null.
      */
     @Nullable
@@ -146,7 +152,7 @@ public class CarUi {
      * using the base layout, ie have the theme attribute "carUiBaseLayout" set to true.
      *
      * <p>Note that you likely don't want to use this without also using
-     * {@link com.android.car.ui.baselayout.InsetsChangedListener}, as without it the Insets
+     * {@link org.codelinaro.bike.ui.baselayout.InsetsChangedListener}, as without it the Insets
      * will automatically be applied to your Activity's content view.
      */
     @Nullable
@@ -163,7 +169,7 @@ public class CarUi {
      * using the base layout, ie have the theme attribute "carUiBaseLayout" set to true.
      *
      * <p>Note that you likely don't want to use this without also using
-     * {@link com.android.car.ui.baselayout.InsetsChangedListener}, as without it the Insets
+     * {@link org.codelinaro.bike.ui.baselayout.InsetsChangedListener}, as without it the Insets
      * will automatically be applied to your Activity's content view.
      *
      * @throws IllegalArgumentException When the activity is not using base layouts.

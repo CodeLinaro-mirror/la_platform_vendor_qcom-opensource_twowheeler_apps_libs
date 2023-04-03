@@ -13,8 +13,14 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.ui.appstyledview;
+package org.codelinaro.bike.ui.appstyledview;
 
 import android.view.LayoutInflater;
 import android.view.View;
@@ -25,8 +31,8 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.android.car.ui.R;
-import com.android.car.ui.appstyledview.AppStyledRecyclerViewAdapter.AppStyledRecyclerViewHolder;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.appstyledview.AppStyledRecyclerViewAdapter.AppStyledRecyclerViewHolder;
 
 /**
  * Adapter for app styled dialog.

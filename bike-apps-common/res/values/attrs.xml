@@ -13,6 +13,12 @@
  See the License for the specific language governing permissions and
  limitations under the License.
 -->
+<!--
+    Changes from Qualcomm Innovation Center are provided under the following license:
+
+    Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+    SPDX-License-Identifier: BSD-3-Clause-Clear
+-->
 <resources>
     <!-- Attributes for the ClickThroughToolbar. -->
     <declare-styleable name="ClickThroughToolbar">
@@ -48,7 +54,7 @@
     <!-- Attributes for UX restrictions compliant Button. -->
     <declare-styleable name="UxrButton">
         <attr name="carUxRestrictions">
-            <!-- Values are copied from android.car.drivingstate.CarUxRestrictions. Note:
+            <!-- Values are copied from codelinaro.bike.drivingstate.BikeUxRestrictions. Note:
             UX_RESTRICTIONS_BASELINE is not allowed here because it's useless and confusing. -->
             <flag name="UX_RESTRICTIONS_NO_DIALPAD" value="1"/>
             <flag name="UX_RESTRICTIONS_NO_FILTERING" value="2"/>

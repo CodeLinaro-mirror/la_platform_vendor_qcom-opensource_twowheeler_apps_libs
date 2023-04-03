@@ -14,6 +14,12 @@
   See the License for the specific language governing permissions and
   limitations under the License.
 -->
+<!--
+    Changes from Qualcomm Innovation Center are provided under the following license:
+
+    Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+    SPDX-License-Identifier: BSD-3-Clause-Clear
+-->
 <FrameLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
@@ -40,7 +46,7 @@
             android:tintMode="src_in"
             tools:ignore="UseAppTint" />
     </FrameLayout>
-    <com.android.car.ui.uxr.DrawableStateSwitch
+    <org.codelinaro.bike.ui.uxr.DrawableStateSwitch
         android:id="@+id/car_ui_toolbar_menu_item_switch"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -48,14 +54,14 @@
         android:clickable="false"/>
 
     <!-- These buttons must have clickable="false" or they will steal the click events from the container -->
-    <com.android.car.ui.uxr.DrawableStateButton
+    <org.codelinaro.bike.ui.uxr.DrawableStateButton
         android:id="@+id/car_ui_toolbar_menu_item_text"
         style="@style/Widget.CarUi.Toolbar.TextButton"
         android:layout_width="wrap_content"
         android:layout_height="match_parent"
         android:layout_gravity="center"
         android:clickable="false"/>
-    <com.android.car.ui.uxr.DrawableStateButton
+    <org.codelinaro.bike.ui.uxr.DrawableStateButton
         android:id="@+id/car_ui_toolbar_menu_item_text_with_icon"
         style="@style/Widget.CarUi.Toolbar.TextButton.WithIcon"
         android:layout_width="wrap_content"

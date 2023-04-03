@@ -13,9 +13,15 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.utils;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.utils;
 
-import static com.android.car.ui.core.CarUi.MIN_TARGET_API;
+import static org.codelinaro.bike.ui.core.CarUi.MIN_TARGET_API;
 
 import android.annotation.SuppressLint;
 import android.annotation.TargetApi;
@@ -43,8 +49,8 @@ import androidx.annotation.Nullable;
 import androidx.annotation.StyleRes;
 import androidx.annotation.UiThread;
 
-import com.android.car.ui.R;
-import com.android.car.ui.uxr.DrawableStateView;
+import org.codelinaro.bike.ui.R;
+import org.codelinaro.bike.ui.uxr.DrawableStateView;
 
 import java.lang.reflect.Method;
 import java.util.ArrayList;

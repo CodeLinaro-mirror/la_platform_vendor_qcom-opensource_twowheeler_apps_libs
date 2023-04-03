@@ -13,16 +13,22 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.ui.toolbar;
+package org.codelinaro.bike.ui.toolbar;
 
 import android.graphics.drawable.Drawable;
 import android.view.View;
 
 import androidx.annotation.Nullable;
 
-import com.android.car.ui.imewidescreen.CarUiImeSearchListItem;
-import com.android.car.ui.recyclerview.CarUiListItem;
+import org.codelinaro.bike.ui.imewidescreen.CarUiImeSearchListItem;
+import org.codelinaro.bike.ui.recyclerview.CarUiListItem;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -137,7 +143,7 @@ public final class SearchConfig {
          * Sets list of search item {@link CarUiListItem} to be displayed in the IMS
          * template. This method should be called when system is running in a wide screen mode. Apps
          * can check that by using
-         * {@link com.android.car.ui.toolbar.ToolbarController#canShowSearchResultItems()}
+         * {@link org.codelinaro.bike.ui.toolbar.ToolbarController#canShowSearchResultItems()}
          * Else, this method will throw an {@link IllegalStateException}
          */
         public SearchConfigBuilder setSearchResultItems(
@@ -157,7 +163,7 @@ public final class SearchConfig {
          *
          * <p>Note: Apps can only call this method if the package name is allowed via OEM to render
          * their view.  To check if the application have the permission to do so or not first call
-         * {@link com.android.car.ui.toolbar.ToolbarController#canShowSearchResultsView()}.
+         * {@link org.codelinaro.bike.ui.toolbar.ToolbarController#canShowSearchResultsView()}.
          * If the app is not allowed this method will throw an {@link IllegalStateException}
          *
          * @param view to be added in the container.

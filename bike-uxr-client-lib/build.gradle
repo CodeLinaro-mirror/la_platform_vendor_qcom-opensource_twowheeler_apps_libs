@@ -50,7 +50,7 @@ android {
         }
     }
 
-    useLibrary 'android.car'
+    useLibrary 'codelinaro.bike'
 }
 
 dependencies {

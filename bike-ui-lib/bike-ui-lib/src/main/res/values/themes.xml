@@ -13,10 +13,16 @@
  See the License for the specific language governing permissions and
  limitations under the License.
 -->
+<!--
+    Changes from Qualcomm Innovation Center are provided under the following license:
+
+    Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+    SPDX-License-Identifier: BSD-3-Clause-Clear
+-->
 <resources xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- TODO: for internal TODOs, expand theme/style to leaf resources as necessary -->
     <style name="Theme.CarUi" parent="@android:style/Theme.DeviceDefault.NoActionBar">
-        <item name="viewInflaterClass">com.android.car.ui.CarUiLayoutInflaterFactory</item>
+        <item name="viewInflaterClass">org.codelinaro.bike.ui.CarUiLayoutInflaterFactory</item>
 
         <!-- TODO(b/150230923) change to true when other apps are ready -->
         <item name="carUiBaseLayout">false</item>

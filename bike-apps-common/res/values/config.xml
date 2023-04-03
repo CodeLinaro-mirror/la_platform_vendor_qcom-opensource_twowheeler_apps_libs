@@ -14,11 +14,17 @@
   ~ See the License for the specific language governing permissions and
   ~ limitations under the License
   -->
+<!--
+    Changes from Qualcomm Innovation Center are provided under the following license:
+
+    Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+    SPDX-License-Identifier: BSD-3-Clause-Clear
+-->
 <resources>
     <!-- This value must remain false for production builds. It is intended to be overlaid in
         the simulator, so third party app developers can notice quickly that they are sending
         improper image references.
-        See: com.android.car.apps.common.CommonFlags#flagImproperImageRefs
+        See: org.codelinaro.bike.apps.common.CommonFlags#flagImproperImageRefs
     -->
     <bool name="flag_improper_image_references">false</bool>
 

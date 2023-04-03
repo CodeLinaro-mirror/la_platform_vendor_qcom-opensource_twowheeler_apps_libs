@@ -13,10 +13,16 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.apps.common;
+package org.codelinaro.bike.apps.common;
 
-import android.car.drivingstate.CarUxRestrictions;
+import codelinaro.bike.drivingstate.BikeUxRestrictions;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.os.Handler;
@@ -27,7 +33,7 @@ import android.widget.Toast;
 
 import androidx.annotation.Nullable;
 
-import com.android.car.ui.utils.CarUxRestrictionsUtil;
+import org.codelinaro.bike.ui.utils.CarUxRestrictionsUtil;
 
 /**
  * UX Restrictions compliant Button.
@@ -45,10 +51,10 @@ public class UxrButton extends TextView {
     private static final int[] STATE_UX_RESTRICTED = {R.attr.state_ux_restricted};
 
     private CarUxRestrictionsUtil mCarUxRestrictionsUtil;
-    private CarUxRestrictions mActiveCarUxRestrictions;
+    private BikeUxRestrictions mActiveCarUxRestrictions;
     private View.OnClickListener mOnClickListenerDelegate;
 
-    @CarUxRestrictions.CarUxRestrictionsInfo
+    @BikeUxRestrictions.CarUxRestrictionsInfo
     private int mRestrictions;
 
     private final Handler mHandler = new Handler();
@@ -93,7 +99,7 @@ public class UxrButton extends TextView {
         TypedArray a = context.obtainStyledAttributes(attrs, R.styleable.UxrButton);
         try {
             mRestrictions = a.getInteger(R.styleable.UxrButton_carUxRestrictions,
-                    CarUxRestrictions.UX_RESTRICTIONS_FULLY_RESTRICTED);
+                    BikeUxRestrictions.UX_RESTRICTIONS_FULLY_RESTRICTED);
         } finally {
             a.recycle();
         }
@@ -137,7 +143,7 @@ public class UxrButton extends TextView {
         return CarUxRestrictionsUtil.isRestricted(mRestrictions, mActiveCarUxRestrictions);
     }
 
-    private void updateActiveCarUxRestrictions(CarUxRestrictions carUxRestrictions) {
+    private void updateActiveCarUxRestrictions(BikeUxRestrictions carUxRestrictions) {
         mActiveCarUxRestrictions = carUxRestrictions;
         mHandler.post(() -> refreshDrawableState());
     }

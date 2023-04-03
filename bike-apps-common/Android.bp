@@ -19,7 +19,7 @@ package {
 }
 
 android_library {
-    name: "car-apps-common",
+    name: "bike-apps-common",
 
     srcs: ["src/**/*.java"],
 
@@ -29,7 +29,7 @@ android_library {
         enabled: false,
     },
 
-    libs: ["android.car-stubs",],
+    libs: ["codelinaro.bike",],
 
     sdk_version: "current",
     min_sdk_version: "28", // P
@@ -44,7 +44,7 @@ android_library {
         "androidx-constraintlayout_constraintlayout",
         "androidx.recyclerview_recyclerview",
         "androidx-constraintlayout_constraintlayout-solver",
-        "car-ui-lib",
+        "bike-ui-lib",
         "junit",
     ],
 }

@@ -13,6 +13,12 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 -->
+<!--
+    Changes from Qualcomm Innovation Center are provided under the following license:
+
+    Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+    SPDX-License-Identifier: BSD-3-Clause-Clear
+-->
 <resources>
     <!-- Control Bar -->
     <!-- Content description for the 'Expand/Collapse' button [CHAR_LIMIT=50] -->
@@ -21,7 +27,7 @@ limitations under the License.
     <string name="car_drawer_open">Open drawer</string>
     <string name="car_drawer_close">Close drawer</string>
 
-    <!-- CarUxRestrictions Utility -->
+    <!-- BikeUxRestrictions Utility -->
     <string name="ellipsis" translatable="false">&#8230;</string>
     <!-- Warn user that the action they are trying to perform is blocked while the car is in motion [CHAR LIMIT=60] -->
     <string name="restricted_while_driving">Feature not available while driving.</string>

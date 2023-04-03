@@ -13,14 +13,20 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.utils;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.utils;
 
-import static android.car.drivingstate.CarUxRestrictions.UX_RESTRICTIONS_LIMIT_STRING_LENGTH;
+import static codelinaro.bike.drivingstate.BikeUxRestrictions.UX_RESTRICTIONS_LIMIT_STRING_LENGTH;
 
-import android.car.Car;
-import android.car.drivingstate.CarUxRestrictions;
-import android.car.drivingstate.CarUxRestrictions.CarUxRestrictionsInfo;
-import android.car.drivingstate.CarUxRestrictionsManager;
+//import codelinaro.bike.Car;
+import codelinaro.bike.drivingstate.BikeUxRestrictions;
+import codelinaro.bike.drivingstate.BikeUxRestrictions.CarUxRestrictionsInfo;
+//import codelinaro.bike.drivingstate.BikeUxRestrictionsManager;
 import android.content.Context;
 import android.os.Build;
 import android.util.Log;
@@ -29,7 +35,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 
-import com.android.car.ui.R;
+import org.codelinaro.bike.ui.R;
 
 import java.util.Collections;
 import java.util.Set;
@@ -39,21 +45,23 @@ import java.util.WeakHashMap;
  * Utility class to access Car Restriction Manager.
  *
  * <p>This class must be a singleton because only one listener can be registered with {@link
- * CarUxRestrictionsManager} at a time, as documented in
- * {@link CarUxRestrictionsManager#registerListener}.
+ * BikeUxRestrictionsManager} at a time, as documented in
+ * {@link BikeUxRestrictionsManager#registerListener}.
  */
 public class CarUxRestrictionsUtil {
     private static final String TAG = "CarUxRestrictionsUtil";
 
-    @NonNull
-    private CarUxRestrictions mCarUxRestrictions = getDefaultRestrictions();
+    @Nullable
+    private BikeUxRestrictions mCarUxRestrictions = getDefaultRestrictions();
 
     private final Set<OnUxRestrictionsChangedListener> mObservers =
             Collections.newSetFromMap(new WeakHashMap<>());
-    private final CarUxRestrictionsManager.OnUxRestrictionsChangedListener mListener =
+    /* TwoWheeler: Disable UxRestriction
+    private final BikeUxRestrictionsManager.OnUxRestrictionsChangedListener mListener =
             (carUxRestrictions) -> {
                 if (carUxRestrictions == null) {
-                    mCarUxRestrictions = getDefaultRestrictions();
+                    // mCarUxRestrictions = getDefaultRestrictions();
+                    return;
                 } else {
                     mCarUxRestrictions = carUxRestrictions;
                 }
@@ -62,13 +70,15 @@ public class CarUxRestrictionsUtil {
                     observer.onRestrictionsChanged(mCarUxRestrictions);
                 }
             };
+        */
     private static CarUxRestrictionsUtil sInstance = null;
 
     private CarUxRestrictionsUtil(Context context) {
+        /* TwoWheeler: Disable RestrictionManager
         try {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
-                Car.createCar(context.getApplicationContext(), null,
-                        Car.CAR_WAIT_TIMEOUT_DO_NOT_WAIT,
+                Bike.createBike(context.getApplicationContext(), null,
+                        Bike.CAR_WAIT_TIMEOUT_DO_NOT_WAIT,
                         (Car car, boolean ready) -> {
                             if (ready) {
                                 registerCarUxRestrictionsListener(car, mListener);
@@ -79,24 +89,28 @@ public class CarUxRestrictionsUtil {
                             }
                         });
             } else {
-                Car car = Car.createCar(context.getApplicationContext());
+                Car car = Bike.createBike(context.getApplicationContext());
                 registerCarUxRestrictionsListener(car, mListener);
             }
         } catch (RuntimeException e) {
             // Can't catch more specific exception, because
             // Car class literally throws RuntimeException or SecurityException on error.
             Log.w(TAG, "Unable to connect to car service, assuming unrestricted", e);
-            mListener.onUxRestrictionsChanged(new CarUxRestrictions.Builder(
-                    false, CarUxRestrictions.UX_RESTRICTIONS_BASELINE, 0)
+            mListener.onUxRestrictionsChanged(new BikeUxRestrictions.Builder(
+                    false, BikeUxRestrictions.UX_RESTRICTIONS_BASELINE, 0)
                     .build());
         }
+        */
     }
 
-    @NonNull
-    private static CarUxRestrictions getDefaultRestrictions() {
-        return new CarUxRestrictions.Builder(
-                true, CarUxRestrictions.UX_RESTRICTIONS_FULLY_RESTRICTED, 0)
+    @Nullable
+    private static BikeUxRestrictions getDefaultRestrictions() {
+        return null;
+        /* TwoWheeler: Disable UxRestriction
+        return new BikeUxRestrictions.Builder(
+                true, BikeUxRestrictions.UX_RESTRICTIONS_FULLY_RESTRICTED, 0)
                 .build();
+        */
     }
 
     /**
@@ -104,9 +118,9 @@ public class CarUxRestrictionsUtil {
      */
     public interface OnUxRestrictionsChangedListener {
         /**
-         * Called when CarUxRestrictions changes
+         * Called when BikeUxRestrictions changes
          */
-        void onRestrictionsChanged(@NonNull CarUxRestrictions carUxRestrictions);
+        void onRestrictionsChanged(@NonNull BikeUxRestrictions carUxRestrictions);
     }
 
     /**
@@ -122,7 +136,7 @@ public class CarUxRestrictionsUtil {
     }
 
     /**
-     * Registers a listener on this class for updates to CarUxRestrictions. Multiple listeners may
+     * Registers a listener on this class for updates to BikeUxRestrictions. Multiple listeners may
      * be registered. Note that this class will only hold a weak reference to the listener, you must
      * maintain a strong reference to it elsewhere.
      */
@@ -138,8 +152,8 @@ public class CarUxRestrictionsUtil {
         mObservers.remove(listener);
     }
 
-    @NonNull
-    public CarUxRestrictions getCurrentRestrictions() {
+    @Nullable
+    public BikeUxRestrictions getCurrentRestrictions() {
         return mCarUxRestrictions;
     }
 
@@ -148,15 +162,16 @@ public class CarUxRestrictionsUtil {
      * given, the method returns true for safety.
      */
     public static boolean isRestricted(
-            @CarUxRestrictionsInfo int restrictionFlags, @Nullable CarUxRestrictions uxr) {
-        return (uxr == null) || ((uxr.getActiveRestrictions() & restrictionFlags) != 0);
+            @CarUxRestrictionsInfo int restrictionFlags, @Nullable BikeUxRestrictions uxr) {
+        return false;
+        //return (uxr == null) || ((uxr.getActiveRestrictions() & restrictionFlags) != 0);
     }
 
     /**
-     * Complies the input string with the given UX restrictions. Returns the original string if
+     * Complies the input string with the given UX restrictions. Returns th original string if
      * already compliant, otherwise a shortened ellipsized string.
      */
-    public static String complyString(Context context, String str, CarUxRestrictions uxr) {
+    public static String complyString(Context context, String str, BikeUxRestrictions uxr) {
 
         if (isRestricted(UX_RESTRICTIONS_LIMIT_STRING_LENGTH, uxr)) {
             int maxLength =
@@ -177,18 +192,19 @@ public class CarUxRestrictionsUtil {
      * Sets car UX restrictions. Only used for testing.
      */
     @VisibleForTesting
-    public void setUxRestrictions(CarUxRestrictions carUxRestrictions) {
+    public void setUxRestrictions(BikeUxRestrictions carUxRestrictions) {
         mCarUxRestrictions = carUxRestrictions;
-        mListener.onUxRestrictionsChanged(mCarUxRestrictions);
+        //mListener.onUxRestrictionsChanged(mCarUxRestrictions);
     }
 
+    /* TwoWheeler: remove dependency on UxRestrictionManager
     private static void registerCarUxRestrictionsListener(
             @NonNull Car car,
-            @NonNull CarUxRestrictionsManager.OnUxRestrictionsChangedListener listener) {
+            @NonNull BikeUxRestrictionsManager.OnUxRestrictionsChangedListener listener) {
         try {
-            CarUxRestrictionsManager carUxRestrictionsManager =
-                    (CarUxRestrictionsManager) car.getCarManager(
-                            Car.CAR_UX_RESTRICTION_SERVICE);
+            BikeUxRestrictionsManager carUxRestrictionsManager =
+                    (BikeUxRestrictionsManager) car.getCarManager(
+                            Bike.CAR_UX_RESTRICTION_SERVICE);
             carUxRestrictionsManager.registerListener(listener);
             listener.onUxRestrictionsChanged(
                     carUxRestrictionsManager.getCurrentCarUxRestrictions());
@@ -197,4 +213,5 @@ public class CarUxRestrictionsUtil {
             // mCarUxRestrictions will be the default
         }
     }
+    */
 }

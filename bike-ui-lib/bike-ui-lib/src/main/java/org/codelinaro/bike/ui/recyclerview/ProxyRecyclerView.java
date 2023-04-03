@@ -13,7 +13,13 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.car.ui.recyclerview;
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
+package org.codelinaro.bike.ui.recyclerview;
 
 import android.content.Context;
 import android.util.AttributeSet;
@@ -25,7 +31,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 /**
  * A proxy class that passes through all the calls to the CarUiRecyclerView supplied in
- * {@code #ProxyRecyclerView(Context, com.android.car.ui.CarUiRecyclerView)}
+ * {@code #ProxyRecyclerView(Context, org.codelinaro.bike.ui.CarUiRecyclerView)}
  */
 public final class ProxyRecyclerView extends RecyclerView {
 

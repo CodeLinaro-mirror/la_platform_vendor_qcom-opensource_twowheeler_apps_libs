@@ -16,12 +16,5 @@
 
 include ':car-ui-lib'
 project(':car-ui-lib').projectDir = new File('./car-ui-lib')
-include ':PaintBooth'
-project(':PaintBooth').projectDir = new File('./paintbooth')
-include ':oem-apis'
-project(':oem-apis').projectDir = new File('./oem-apis')
-include ':plugin'
-project(':plugin').projectDir = new File('./referencedesign/plugin')
 
 rootProject.name='Chassis'
-include ':car-rotary-lib'

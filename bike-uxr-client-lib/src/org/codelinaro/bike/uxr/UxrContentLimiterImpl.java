@@ -13,10 +13,16 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.uxr;
+package org.codelinaro.bike.uxr;
 
-import android.car.drivingstate.CarUxRestrictions;
+import codelinaro.bike.drivingstate.BikeUxRestrictions;
 import android.content.Context;
 import android.util.Log;
 
@@ -24,14 +30,14 @@ import androidx.annotation.IdRes;
 import androidx.annotation.NonNull;
 import androidx.annotation.XmlRes;
 
-import com.android.car.ui.recyclerview.ContentLimiting;
-import com.android.car.ui.utils.CarUxRestrictionsUtil;
-import com.android.car.uxr.CarUxRestrictionsAppConfig.ListConfig;
+import org.codelinaro.bike.ui.recyclerview.ContentLimiting;
+import org.codelinaro.bike.ui.utils.CarUxRestrictionsUtil;
+import org.codelinaro.bike.uxr.CarUxRestrictionsAppConfig.ListConfig;
 
 /**
  * A class that can work together with a {@link ContentLimiting} {@link
  * androidx.recyclerview.widget.RecyclerView.Adapter} object to provide content limiting ability
- * based on changes to the state of the car, by listening for the latest {@link CarUxRestrictions}.
+ * based on changes to the state of the car, by listening for the latest {@link BikeUxRestrictions}.
  *
  * <p>This class manages 3 things:
  * <ul>
@@ -63,7 +69,7 @@ public class UxrContentLimiterImpl implements UxrContentLimiter {
         private static final String TAG = "ContentLimitListener";
 
         @Override
-        public void onRestrictionsChanged(@NonNull CarUxRestrictions carUxRestrictions) {
+        public void onRestrictionsChanged(@NonNull BikeUxRestrictions carUxRestrictions) {
             if (mAdapter == null) {
                 Log.w(TAG, "No adapter registered.");
                 return;
@@ -74,10 +80,10 @@ public class UxrContentLimiterImpl implements UxrContentLimiter {
             mAdapter.setMaxItems(maxItems);
         }
 
-        private int getMaxItemsToUse(CarUxRestrictions carUxRestrictions, @IdRes int id) {
+        private int getMaxItemsToUse(BikeUxRestrictions carUxRestrictions, @IdRes int id) {
             // Unrelated restrictions are active. Quit early.
             if ((carUxRestrictions.getActiveRestrictions()
-                    & CarUxRestrictions.UX_RESTRICTIONS_LIMIT_CONTENT)
+                    & BikeUxRestrictions.UX_RESTRICTIONS_LIMIT_CONTENT)
                     == 0) {
                 logD("Lists are unrestricted.");
                 return ContentLimiting.UNLIMITED;
@@ -126,14 +132,14 @@ public class UxrContentLimiterImpl implements UxrContentLimiter {
     }
 
     /**
-     * Start listening for changes to {@link CarUxRestrictions}.
+     * Start listening for changes to {@link BikeUxRestrictions}.
      */
     public void start() {
         mCarUxRestrictionsUtil.register(mListener);
     }
 
     /**
-     * Stop listening for changes to {@link CarUxRestrictions}.
+     * Stop listening for changes to {@link BikeUxRestrictions}.
      */
     public void stop() {
         mCarUxRestrictionsUtil.unregister(mListener);

@@ -13,15 +13,21 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/*
+ * Changes from Qualcomm Innovation Center are provided under the following license:
+ *
+ * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
+ * SPDX-License-Identifier: BSD-3-Clause-Clear
+ */
 
-package com.android.car.apps.common.imaging;
+package org.codelinaro.bike.apps.common.imaging;
 
 import android.net.Uri;
 import android.util.Size;
 
 import androidx.core.util.Preconditions;
 
-import com.android.car.apps.common.UriUtils;
+import org.codelinaro.bike.apps.common.UriUtils;
 
 import java.util.Objects;
 
@@ -31,7 +37,7 @@ class ImageKey {
     public final Uri mImageUri;
     public final Size mMaxImageSize;
 
-    /** imageUri must NOT be {@link com.android.car.apps.common.UriUtils#isEmpty}*/
+    /** imageUri must NOT be {@link org.codelinaro.bike.apps.common.UriUtils#isEmpty}*/
     ImageKey(Uri imageUri, Size maxImageSize) {
         Preconditions.checkArgument(!UriUtils.isEmpty(imageUri), "Empty uri!");
         mImageUri = imageUri;
